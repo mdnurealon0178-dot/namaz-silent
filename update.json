@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
+  "versionCode": 7,
+  "versionName": "1.6",
   "apkUrl": "https://raw.githubusercontent.com/mdnurealon0178-dot/namaz-silent/main/NamazSilent.apk.b64",
-  "sha256": "40e6d87a98e8d04e64e8dd6682cfda1238250db20b927bc495ca32d087c68f58",
-  "notes": "জামাতের সময় এখন ট্যাপ করে বেছে নেওয়া যাবে — AM/PM সহ, লিখতে হবে না"
+  "sha256": "557184e9215dd8ddd048877487ef07d595e24421d6a1c5cf14db55284009eb9f",
+  "notes": "মাগরিব এখন অটোমেটিক (প্রতিদিন সূর্যাস্ত অনুযায়ী), আর ±৫ মিনিট ট্যাপ করে ঠিক করা যাবে — লিখতে হবে না"
 }
