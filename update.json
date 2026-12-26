@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
+  "versionCode": 6,
+  "versionName": "1.5",
   "apkUrl": "https://raw.githubusercontent.com/mdnurealon0178-dot/namaz-silent/main/NamazSilent.apk.b64",
-  "sha256": "bb8d3f952b52b366ce5414d8cbb26d12dfb4817309213c96215ffa02fa1500e0",
-  "notes": "GitHub অটো-আপডেট এখন চালু — নতুন ভার্সন এলে অ্যাপ নিজেই জানিয়ে দেবে"
+  "sha256": "40e6d87a98e8d04e64e8dd6682cfda1238250db20b927bc495ca32d087c68f58",
+  "notes": "জামাতের সময় এখন ট্যাপ করে বেছে নেওয়া যাবে — AM/PM সহ, লিখতে হবে না"
 }
