@@ -1,7 +1,7 @@
 {
-  "versionCode": 22,
-  "versionName": "3.1",
+  "versionCode": 23,
+  "versionName": "3.2",
   "apkUrl": "https://raw.githubusercontent.com/mdnurealon0178-dot/namaz-silent/main/NamazSilent.apk.b64",
-  "sha256": "715f03f2ea23809f11ab0ea0c6fa443e60462eba0dc61c1564993e045d03c005",
-  "notes": "নতুন রাজকীয় প্রিমিয়াম বাংলা ফন্ট — বইয়ের মতো সুন্দর স্টাইলে পুরো অ্যাপ"
+  "sha256": "0005b5e7329e014933c4b3cd3daed46399fbabaab7e3292776845d8d80b737cc",
+  "notes": "নতুন প্রিমিয়াম লোগো ও অ্যানিমেশন এসেছে"
 }
