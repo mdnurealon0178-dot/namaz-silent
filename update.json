@@ -1,7 +1,7 @@
 {
-  "versionCode": 26,
-  "versionName": "3.5",
+  "versionCode": 27,
+  "versionName": "3.6",
   "apkUrl": "https://raw.githubusercontent.com/mdnurealon0178-dot/namaz-silent/main/NamazSilent.apk.b64",
-  "sha256": "8d8d20edeaeb037f8f835f6809b8af9888d621d6ee0cb895832b9dede5e80fb7",
-  "notes": "নতুন রঙ: মাঝরাত নীল ও রুপালি"
+  "sha256": "1e83f4a0979fbd2bd2455926b0683cdd76e6f850663e63488038736d399f7637",
+  "notes": "v3.6: মাঝরাত নীল-রুপালি রঙের সঙ্গে মিলিয়ে চাঁদের আলোর অ্যানিমেশন"
 }
