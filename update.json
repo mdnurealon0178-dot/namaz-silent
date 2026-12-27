@@ -1,7 +1,7 @@
 {
-  "versionCode": 46,
-  "versionName": "5.5",
+  "versionCode": 47,
+  "versionName": "5.6",
   "apkUrl": "https://raw.githubusercontent.com/mdnurealon0178-dot/namaz-silent/main/NamazSilent.apk.b64",
-  "sha256": "44f72e5508ab793bfa7cf3a3c391a4a5cd60c611c134ed8276ec96183ce66942",
-  "notes": "সাদাসিধা অ্যানিমেশন — ছোট কণা আর ব্যস্ত ইফেক্ট বাদ; শুধু আকাশ, সূর্য-চাঁদ, ভেসে চলা মেঘ, মসজিদ আর রিং। মেঘ না নড়ার বাগও ঠিক করা"
+  "sha256": "3d29e91e8195ed9c18640927da9e5646680d411af3a9531aa0ab09f38f47da5a",
+  "notes": "মেঘ এখন আসল মেঘের মতো — নরম ফোলা, ভেসে চলে। মাগরিব থেকে মিটিমিটি তারা আর বাঁকা চাঁদ, রিংয়ে হালকা অ্যানিমেশন"
 }
