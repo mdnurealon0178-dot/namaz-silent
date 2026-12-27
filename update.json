@@ -1,7 +1,7 @@
 {
-  "versionCode": 45,
-  "versionName": "5.4",
+  "versionCode": 46,
+  "versionName": "5.5",
   "apkUrl": "https://raw.githubusercontent.com/mdnurealon0178-dot/namaz-silent/main/NamazSilent.apk.b64",
-  "sha256": "7c7f0ae8267fc8ae5eb4603803954e32d38807994827d75023b885752cfc4239",
-  "notes": "মেঘ না নড়ার আসল বাগ ঠিক করা হয়েছে — এখন মেঘ সত্যিই ভেসে চলবে, সন্ধ্যা-রাতেও স্পষ্ট দেখা যাবে"
+  "sha256": "44f72e5508ab793bfa7cf3a3c391a4a5cd60c611c134ed8276ec96183ce66942",
+  "notes": "সাদাসিধা অ্যানিমেশন — ছোট কণা আর ব্যস্ত ইফেক্ট বাদ; শুধু আকাশ, সূর্য-চাঁদ, ভেসে চলা মেঘ, মসজিদ আর রিং। মেঘ না নড়ার বাগও ঠিক করা"
 }
