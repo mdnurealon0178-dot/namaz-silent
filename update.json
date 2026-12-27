@@ -1,7 +1,7 @@
 {
-  "versionCode": 47,
-  "versionName": "5.6",
+  "versionCode": 48,
+  "versionName": "5.7",
   "apkUrl": "https://raw.githubusercontent.com/mdnurealon0178-dot/namaz-silent/main/NamazSilent.apk.b64",
-  "sha256": "3d29e91e8195ed9c18640927da9e5646680d411af3a9531aa0ab09f38f47da5a",
-  "notes": "মেঘ এখন আসল মেঘের মতো — নরম ফোলা, ভেসে চলে। মাগরিব থেকে মিটিমিটি তারা আর বাঁকা চাঁদ, রিংয়ে হালকা অ্যানিমেশন"
+  "sha256": "39d01988b7606965b8339a6d82bb67bbb2c53337369b093f5c6f25cb61c600dd",
+  "notes": "শুক্রবারের জুমার আলাদা সেকশন — নিজের সময় (ডিফল্ট ১:৩০ PM), নিজের সাইলেন্ট সময়কাল (ডিফল্ট ৪৫ মিনিট) আর নিজের সুইচ; শুক্রবার যোহরের বদলে জুমা চলবে"
 }
