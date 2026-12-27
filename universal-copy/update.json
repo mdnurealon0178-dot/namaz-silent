@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "2.2",
+  "versionCode": 9,
+  "versionName": "2.3",
   "apkUrl": "https://raw.githubusercontent.com/mdnurealon0178-dot/namaz-silent/main/universal-copy/UniversalCopy.apk.b64.part00",
   "apkParts": [
     "https://raw.githubusercontent.com/mdnurealon0178-dot/namaz-silent/main/universal-copy/UniversalCopy.apk.b64.part00",
@@ -11,6 +11,6 @@
     "https://raw.githubusercontent.com/mdnurealon0178-dot/namaz-silent/main/universal-copy/UniversalCopy.apk.b64.part05",
     "https://raw.githubusercontent.com/mdnurealon0178-dot/namaz-silent/main/universal-copy/UniversalCopy.apk.b64.part06"
   ],
-  "sha256": "d7ce49cb5f61e2bd66a726a087001c68336097105318b1d20cac6ca832e485ce",
-  "notes": "অটো আপডেট চালু হয়েছে — নতুন ভার্সন এলে অ্যাপ নিজে থেকেই জানিয়ে দেবে"
+  "sha256": "c7b8329a90ce467f21303dd1608156fb3d94287a446e2ff604eedfeb4d0d1f79",
+  "notes": "নতুন প্রিমিয়াম ডিজাইন (লাইট/ডার্ক মোড), নম্বর দিয়ে সিলেক্ট, স্মার্ট বাটন (কল/ম্যাপ/অনুবাদ), স্ক্রল করে পুরো পেজ, টাইল ও উইজেট"
 }
