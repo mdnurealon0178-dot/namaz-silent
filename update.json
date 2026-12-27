@@ -1,7 +1,7 @@
 {
-  "versionCode": 25,
-  "versionName": "3.4",
+  "versionCode": 26,
+  "versionName": "3.5",
   "apkUrl": "https://raw.githubusercontent.com/mdnurealon0178-dot/namaz-silent/main/NamazSilent.apk.b64",
-  "sha256": "bacf531cf6379c3ea44ee214f780e5e0a5e7adf091ec1f0c3591d83f13fbf833",
-  "notes": "অ্যানিমেশন আরও সুন্দর করে সাজানো হয়েছে — স্প্রিং মোশন, সোনালি ঝলক, তারা-চাঁদের ঝিলিক, ট্যাপে ঝলক"
+  "sha256": "8d8d20edeaeb037f8f835f6809b8af9888d621d6ee0cb895832b9dede5e80fb7",
+  "notes": "নতুন রঙ: মাঝরাত নীল ও রুপালি"
 }
