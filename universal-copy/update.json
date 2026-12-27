@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "2.3",
+  "versionCode": 10,
+  "versionName": "2.4",
   "apkUrl": "https://raw.githubusercontent.com/mdnurealon0178-dot/namaz-silent/main/universal-copy/UniversalCopy.apk.b64.part00",
   "apkParts": [
     "https://raw.githubusercontent.com/mdnurealon0178-dot/namaz-silent/main/universal-copy/UniversalCopy.apk.b64.part00",
@@ -11,6 +11,6 @@
     "https://raw.githubusercontent.com/mdnurealon0178-dot/namaz-silent/main/universal-copy/UniversalCopy.apk.b64.part05",
     "https://raw.githubusercontent.com/mdnurealon0178-dot/namaz-silent/main/universal-copy/UniversalCopy.apk.b64.part06"
   ],
-  "sha256": "c7b8329a90ce467f21303dd1608156fb3d94287a446e2ff604eedfeb4d0d1f79",
-  "notes": "নতুন প্রিমিয়াম ডিজাইন (লাইট/ডার্ক মোড), নম্বর দিয়ে সিলেক্ট, স্মার্ট বাটন (কল/ম্যাপ/অনুবাদ), স্ক্রল করে পুরো পেজ, টাইল ও উইজেট"
+  "sha256": "2f8e57240597ba1ee6648d61adff5b1c29dc7a7c61931c5a394e1918482b15c6",
+  "notes": "সবকিছু অটোমেটিক: বাবলে ট্যাপ করলেই পেজের লেখা + ছবির লেখা + গ্যালারির ছবির লেখা একসাথে আসবে — আলাদা বাটন বা ভাষা বাছতে হবে না।"
 }
