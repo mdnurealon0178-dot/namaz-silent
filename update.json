@@ -1,7 +1,7 @@
 {
-  "versionCode": 49,
-  "versionName": "5.8",
+  "versionCode": 50,
+  "versionName": "5.9",
   "apkUrl": "https://raw.githubusercontent.com/mdnurealon0178-dot/namaz-silent/main/NamazSilent.apk.b64",
-  "sha256": "292db664aafca3cc2b5c9bc8d63f1c0a9266494e94a6ebab88d56d7a3ae7f059",
-  "notes": "জুমার সেকশনে −৫/+৫ অপশন — জুমার সময় থেকে কয় মিনিট আগে/পরে সাইলেন্ট হবে ঠিক করুন; রিংয়ে নতুন প্রিমিয়াম অ্যানিমেশন"
+  "sha256": "e327f22657d5800b5de32b9427adc59f606de88ca7be373aff8a49eb75fd6aad",
+  "notes": "লেআউট ঠিক করা হয়েছে — নামাজের সারি এখন দুই লাইনে পরিষ্কার দেখাবে"
 }
