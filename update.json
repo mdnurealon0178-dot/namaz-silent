@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "2.9",
+  "versionCode": 21,
+  "versionName": "3.0",
   "apkUrl": "https://raw.githubusercontent.com/mdnurealon0178-dot/namaz-silent/main/NamazSilent.apk.b64",
-  "sha256": "435c07cf8bb21abe60381ce37e53f5f1e9ea5dbfeb1bd01675f4cfd7e3e2f9b4",
-  "notes": "প্রিমিয়াম Baloo Da 2 বাংলা ফন্ট; সময়ে ট্যাপ করলেই এডিট, আলাদা সময় সাজান অপশন বাদ"
+  "sha256": "e0b87165aa48c90798737b3b38d48839496c06c8233ccf1596a3aad75aab1bb3",
+  "notes": "প্রিমিয়াম বাংলা ফন্ট এবার পুরো অ্যাপে জোর করে বসানো হয়েছে — সব লেখা গোলগাল প্রিমিয়াম রূপে দেখাবে"
 }
