@@ -1,7 +1,7 @@
 {
-  "versionCode": 43,
-  "versionName": "5.2",
+  "versionCode": 44,
+  "versionName": "5.3",
   "apkUrl": "https://raw.githubusercontent.com/mdnurealon0178-dot/namaz-silent/main/NamazSilent.apk.b64",
-  "sha256": "9bb1f5bcc13c15759ec64a4c10f6cf2b787a6f2685d4ceb22c2544aa7aac0f89",
-  "notes": "প্রতিটি নামাজের আলাদা সাইলেন্ট সময়কাল — নামাজের সময়ে ট্যাপ করে ১০ থেকে ৬০ মিনিট বেছে নিন"
+  "sha256": "1411065eef9228a092e68f548c1f2cc77f83d1acc222aa479cfab0cb362ac49a",
+  "notes": "মেঘ এখন স্পষ্টভাবে ভেসে চলবে — গতি বাড়ানো হয়েছে"
 }
