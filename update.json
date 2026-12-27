@@ -1,7 +1,7 @@
 {
-  "versionCode": 36,
-  "versionName": "4.5",
+  "versionCode": 37,
+  "versionName": "4.6",
   "apkUrl": "https://raw.githubusercontent.com/mdnurealon0178-dot/namaz-silent/main/NamazSilent.apk.b64",
-  "sha256": "8b97f32168b16ef8445bca668feb2c65a4c18e298c07d99bc7df46e6412c0ca4",
-  "notes": "রিংয়ের রঙ হলুদ-সবুজ প্রিমিয়াম গ্রেডিয়েন্ট"
+  "sha256": "649d7b6d6b12be8e2e945d7e5dc11946cdb750db422a653e333e542bd79befe0",
+  "notes": "রিংয়ের ভিতরে শুধু বাংলা লেখা"
 }
