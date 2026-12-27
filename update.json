@@ -1,7 +1,7 @@
 {
-  "versionCode": 30,
-  "versionName": "3.9",
+  "versionCode": 31,
+  "versionName": "4.0",
   "apkUrl": "https://raw.githubusercontent.com/mdnurealon0178-dot/namaz-silent/main/NamazSilent.apk.b64",
-  "sha256": "19321f54d12842eecb7c1844cf973293c69378307a3ef8b7f7afd6d770af2964",
-  "notes": "v3.9: অ্যানিমেশন আরও সাজানো — অরোরা, পাপড়ি, তসবিহ, আলোর বৃষ্টি"
+  "sha256": "ee72a65615f55d546d08bfe61ceeb1fdc7cab914b42336a061ce98db288b1e42",
+  "notes": "v4.0: গোল রিংয়ে জমকালো অ্যানিমেশন — ঘূর্ণায়মান স্তর, কক্ষপথে চাঁদ-তারা, ঢেউ; হিরো কার্ডে 3D দোল, ঘণ্টার দোল, চাঁদের কনফেটি"
 }
