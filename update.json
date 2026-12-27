@@ -1,7 +1,7 @@
 {
-  "versionCode": 29,
-  "versionName": "3.8",
+  "versionCode": 30,
+  "versionName": "3.9",
   "apkUrl": "https://raw.githubusercontent.com/mdnurealon0178-dot/namaz-silent/main/NamazSilent.apk.b64",
-  "sha256": "1194e52bc96fa492bc4f17d283e7000c50e00d9b28ed3e70a7b4897c9074fa15",
-  "notes": "v3.8: অ্যানিমেশন আরও সাজানো — কুয়াশা, জোনাকি, ঝুলন্ত লণ্ঠন, নক্ষত্রমণ্ডল, চাঁদের আলোর বিম"
+  "sha256": "19321f54d12842eecb7c1844cf973293c69378307a3ef8b7f7afd6d770af2964",
+  "notes": "v3.9: অ্যানিমেশন আরও সাজানো — অরোরা, পাপড়ি, তসবিহ, আলোর বৃষ্টি"
 }
