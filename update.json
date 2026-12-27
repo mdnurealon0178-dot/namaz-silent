@@ -1,7 +1,7 @@
 {
-  "versionCode": 32,
-  "versionName": "4.1",
+  "versionCode": 33,
+  "versionName": "4.2",
   "apkUrl": "https://raw.githubusercontent.com/mdnurealon0178-dot/namaz-silent/main/NamazSilent.apk.b64",
-  "sha256": "bf2bb197c69fe1e468a705d4a0c71d94d839c070143d4161d276d72962b8d324",
-  "notes": "v4.1: গোল রিংয়ে প্রিমিয়াম গোলাপি-বেগুনি গ্রেডিয়েন্ট — রিংয়ের অ্যানিমেশন আগের মতোই, শুধু রঙ বদলেছে"
+  "sha256": "40fec66ddbc5a8a8843f19cfb17b328f0f2a86c7cf65fb259157dc4b4903c40b",
+  "notes": "রিংয়ের অ্যানিমেশন প্রথমের মতো ফিরিয়ে আনা হয়েছে, শুধু রঙ গোলাপি-বেগুনি প্রিমিয়াম গ্রেডিয়েন্ট"
 }
