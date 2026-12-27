@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "2.0",
+  "versionCode": 12,
+  "versionName": "2.1",
   "apkUrl": "https://raw.githubusercontent.com/mdnurealon0178-dot/namaz-silent/main/NamazSilent.apk.b64",
-  "sha256": "48858c52e9a64c4f2222afea85160d9df18a05a051cbd4a869ea1cb002a8ea07",
-  "notes": "নতুন প্রিমিয়াম ডিজাইন — রয়্যাল বেগুনি ও সোনালি রঙ; এডিটের প্রতিটি অংশ এখন একদম আলাদা পেজে, স্ক্রল করে অন্য অংশে যাবে না"
+  "sha256": "7d5d82e15fd3da429f3ef4825f65bd5f3fd8998ab211ba46d4ba233b7f61e561",
+  "notes": "v2.1: অ্যাপ খুললেই বন্ধ হয়ে যাওয়ার সমস্যা ঠিক করা হয়েছে। রয়্যাল বেগুনি + সোনালি ডিজাইন ও এডিটের আলাদা পেজ আগের মতোই।"
 }
