@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
+  "versionCode": 9,
+  "versionName": "1.8",
   "apkUrl": "https://raw.githubusercontent.com/mdnurealon0178-dot/namaz-silent/main/NamazSilent.apk.b64",
-  "sha256": "a55ee0e0819d6ae5f6b625fef45ddfedf46bcb60f21a4aee31445c2a903e3d11",
-  "notes": "ওপরে তিন ডট (⋮) মেনু — সেখান থেকে এডিট আর আপডেট চেক"
+  "sha256": "e81f7f2317fa16aaefee12e0a6a783e6b824ee829fb84f871d405d8d79830528",
+  "notes": "নতুন প্রিমিয়াম ডিজাইন — মিডনাইট নেভি ও শ্যাম্পেন-গোল্ড রঙ, আরও সুন্দর রূপ"
 }
