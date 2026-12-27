@@ -1,7 +1,7 @@
 {
-  "versionCode": 39,
-  "versionName": "4.8",
+  "versionCode": 40,
+  "versionName": "4.9",
   "apkUrl": "https://raw.githubusercontent.com/mdnurealon0178-dot/namaz-silent/main/NamazSilent.apk.b64",
-  "sha256": "db3ca36c763fb26760fadb4706b1c4cb47a60e122a9e430540f0843da7b1959f",
-  "notes": "পুরো অ্যাপে বাংলা লেখা, শুধু AM/PM ইংরেজিতে। রিংটা আরও বড় করা হয়েছে।"
+  "sha256": "40f72b9bb9fc793b82daf5357a381df77b655ffdfbf6bceab1285ffbbc75d6a1",
+  "notes": "রিং চিকন করা হয়েছে, ভিতরের লেখা রিং থেকে দূরে থাকবে"
 }
