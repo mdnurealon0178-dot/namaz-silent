@@ -1,7 +1,7 @@
 {
-  "versionCode": 41,
-  "versionName": "5.0",
+  "versionCode": 42,
+  "versionName": "5.1",
   "apkUrl": "https://raw.githubusercontent.com/mdnurealon0178-dot/namaz-silent/main/NamazSilent.apk.b64",
-  "sha256": "66a87fd3026c9e4e7ac273cfeea75aa17a078b27f09d95c03a7fce3fe4ba29c9",
-  "notes": "সময়ের সাথে সাথে আকাশ বদলাবে — ফজরে সূর্যোদয়, দুপুরে নীল আকাশ, মাগরিবে সূর্যাস্ত, এশায় চাঁদ-তারা"
+  "sha256": "0d9c8e21e6aef751d7f2551061f46d242d4e810f67998bc8df7b85c8907701b5",
+  "notes": "আকাশে মেঘ যোগ হয়েছে — দিনে সাদা, ভোরে-সন্ধ্যায় গোলাপি-কমলা, রাতে রুপালি মেঘ ভেসে যাবে"
 }
