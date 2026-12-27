@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "2.6",
+  "versionCode": 18,
+  "versionName": "2.7",
   "apkUrl": "https://raw.githubusercontent.com/mdnurealon0178-dot/namaz-silent/main/NamazSilent.apk.b64",
-  "sha256": "b1786582916d4849171cfe4947462ef03a6df0eea577342d84166b3454501d5c",
-  "notes": "আপডেট চেক এখন সঙ্গে সঙ্গে নতুন ভার্সন ধরবে — ক্যাশের কারণে দেরি হবে না"
+  "sha256": "bb61234de140ef03011d0568751a39b1bb27ee9d0b97dac9d95aa820420774ac",
+  "notes": "এখন আপডেট নিজে নিজেই ইনস্টল হবে — বারবার Install চাপতে হবে না"
 }
