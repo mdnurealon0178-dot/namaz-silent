@@ -1,7 +1,7 @@
 {
-  "versionCode": 13,
-  "versionName": "2.2",
+  "versionCode": 14,
+  "versionName": "2.3",
   "apkUrl": "https://raw.githubusercontent.com/mdnurealon0178-dot/namaz-silent/main/NamazSilent.apk.b64",
-  "sha256": "420247c62faa607ca92b4209e8dee901602e9aecff8b624959c6bf4c226cce49",
-  "notes": "অনুমতি ও পরীক্ষা করুন এখন ওপরের ⋮ মেনুতে — হোম স্ক্রিন আরও পরিষ্কার।"
+  "sha256": "a6fc8bec80faf1ed28c837b4d1b3507cefc296f8afa22537dc8b8258ff3327eb",
+  "notes": "পরবর্তী নামাজের কাউন্টডাউন রিংটা আরও বড় করা হয়েছে"
 }
