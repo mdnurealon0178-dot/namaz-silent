@@ -1,7 +1,7 @@
 {
-  "versionCode": 44,
-  "versionName": "5.3",
+  "versionCode": 45,
+  "versionName": "5.4",
   "apkUrl": "https://raw.githubusercontent.com/mdnurealon0178-dot/namaz-silent/main/NamazSilent.apk.b64",
-  "sha256": "1411065eef9228a092e68f548c1f2cc77f83d1acc222aa479cfab0cb362ac49a",
-  "notes": "মেঘ এখন স্পষ্টভাবে ভেসে চলবে — গতি বাড়ানো হয়েছে"
+  "sha256": "7c7f0ae8267fc8ae5eb4603803954e32d38807994827d75023b885752cfc4239",
+  "notes": "মেঘ না নড়ার আসল বাগ ঠিক করা হয়েছে — এখন মেঘ সত্যিই ভেসে চলবে, সন্ধ্যা-রাতেও স্পষ্ট দেখা যাবে"
 }
