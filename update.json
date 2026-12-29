@@ -1,7 +1,7 @@
 {
-  "versionCode": 64,
-  "versionName": "7.3",
+  "versionCode": 65,
+  "versionName": "7.4",
   "apkUrl": "https://raw.githubusercontent.com/mdnurealon0178-dot/namaz-silent/main/NamazSilent.apk.b64",
-  "sha256": "e36f5b04b4b13a3d4ea459874c62dd1b708d8c1d7449584af04bf0db97a972bf",
-  "notes": "v7.3: transparent cards, stronger 3D text"
+  "sha256": "4f21943652a2a67e11ca3876bc5a2594d9a48426a1ec6f0b970494c0ae887d57",
+  "notes": "v7.4: অ্যাপে আপডেট চাপলেই আপডেট হবে — বারবার ইনস্টল নয়"
 }
