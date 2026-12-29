@@ -1,7 +1,7 @@
 {
-  "versionCode": 50,
-  "versionName": "5.9",
+  "versionCode": 54,
+  "versionName": "6.3",
   "apkUrl": "https://raw.githubusercontent.com/mdnurealon0178-dot/namaz-silent/main/NamazSilent.apk.b64",
-  "sha256": "e327f22657d5800b5de32b9427adc59f606de88ca7be373aff8a49eb75fd6aad",
-  "notes": "লেআউট ঠিক করা হয়েছে — নামাজের সারি এখন দুই লাইনে পরিষ্কার দেখাবে"
+  "sha256": "d327c10c6c7291bf5d1703cee5055bf517d9f3c1cdeed56819b499ab19772a3c",
+  "notes": "ডিজাইন আরও প্রিমিয়াম করা হয়েছে"
 }
