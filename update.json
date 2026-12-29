@@ -1,7 +1,7 @@
 {
-  "versionCode": 59,
-  "versionName": "6.8",
+  "versionCode": 60,
+  "versionName": "6.9",
   "apkUrl": "https://raw.githubusercontent.com/mdnurealon0178-dot/namaz-silent/main/NamazSilent.apk.b64",
-  "sha256": "4f56fe52e834f3b8a17c7539d25440acd8b3f5f24debb4349c5f1abb80ef48a2",
-  "notes": "ডিজাইন আরও প্রিমিয়াম করা হয়েছে"
+  "sha256": "15f80bc17db7ccc8062cc25fc3457d11a3795f650596232b97dc364eb4defd67",
+  "notes": "দিনে-রাতে লেখা স্পষ্ট: দিনে হালকা কার্ডে গাঢ় লেখা, রাতে রুপালি লেখা — আকাশের সঙ্গে নিজে নিজে বদলাবে"
 }
