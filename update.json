@@ -1,7 +1,7 @@
 {
-  "versionCode": 62,
-  "versionName": "7.1",
+  "versionCode": 63,
+  "versionName": "7.2",
   "apkUrl": "https://raw.githubusercontent.com/mdnurealon0178-dot/namaz-silent/main/NamazSilent.apk.b64",
-  "sha256": "27f20184bf052572f68e0fc9f3085fa4e8ca17b2706b283d92866dcef623b83c",
-  "notes": "শুধু লেখার রঙ দিন-রাতে স্পষ্ট, কার্ডের রঙ আগের মতোই"
+  "sha256": "99c9398e5fdf27ffaa38cd0a7290caded9b4ba25d0ba187659241bd97a04ccdd",
+  "notes": "কার্ড পানি রঙের, লেখায় থ্রিডি ভাব — দূর থেকে স্পষ্ট"
 }
