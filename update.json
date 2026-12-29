@@ -1,7 +1,7 @@
 {
-  "versionCode": 63,
-  "versionName": "7.2",
+  "versionCode": 64,
+  "versionName": "7.3",
   "apkUrl": "https://raw.githubusercontent.com/mdnurealon0178-dot/namaz-silent/main/NamazSilent.apk.b64",
-  "sha256": "99c9398e5fdf27ffaa38cd0a7290caded9b4ba25d0ba187659241bd97a04ccdd",
-  "notes": "কার্ড পানি রঙের, লেখায় থ্রিডি ভাব — দূর থেকে স্পষ্ট"
+  "sha256": "e36f5b04b4b13a3d4ea459874c62dd1b708d8c1d7449584af04bf0db97a972bf",
+  "notes": "v7.3: transparent cards, stronger 3D text"
 }
