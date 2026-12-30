@@ -1,7 +1,7 @@
 {
-  "versionCode": 66,
-  "versionName": "7.5",
+  "versionCode": 67,
+  "versionName": "7.6",
   "apkUrl": "https://raw.githubusercontent.com/mdnurealon0178-dot/namaz-silent/main/NamazSilent.apk.b64",
-  "sha256": "1906e17a847ae84429cc1c41a4bc42d8481922f877b5fbc21c79737976c6f878",
-  "notes": "v7.5: নামাজ সাইলেন্ট লেখার সাদা ভাব কমানো হয়েছে"
+  "sha256": "043dfb9a2873c96eab2cf89c744c86ae31041a26da976b3c80f44eb6181897b1",
+  "notes": "v7.6: নামাজ সাইলেন্ট লেখার উজ্জ্বলতা আরও কমানো হয়েছে"
 }
