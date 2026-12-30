@@ -1,7 +1,7 @@
 {
-  "versionCode": 68,
-  "versionName": "7.7",
+  "versionCode": 69,
+  "versionName": "7.8",
   "apkUrl": "https://raw.githubusercontent.com/mdnurealon0178-dot/namaz-silent/main/NamazSilent.apk.b64",
-  "sha256": "8bbb183bb9ec9a0075c4250ca77856e75f2547b49d4670d0cbc24314c24f20e9",
-  "notes": "নামের লেখা গাঢ় নীল করা হয়েছে"
+  "sha256": "b841698cfc7a7190282b53d5fa415c6d44b4ddf9eb5fd1f9b2cd46ec33236b76",
+  "notes": "v7.8: card colours change with time of day (light cards + dark text by day, dark transparent + light text by night), title less 3D premium blue"
 }
