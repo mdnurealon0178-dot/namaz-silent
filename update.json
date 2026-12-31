@@ -1,7 +1,7 @@
 {
-  "versionCode": 69,
-  "versionName": "7.8",
+  "versionCode": 71,
+  "versionName": "8.0",
   "apkUrl": "https://raw.githubusercontent.com/mdnurealon0178-dot/namaz-silent/main/NamazSilent.apk.b64",
-  "sha256": "b841698cfc7a7190282b53d5fa415c6d44b4ddf9eb5fd1f9b2cd46ec33236b76",
-  "notes": "v7.8: card colours change with time of day (light cards + dark text by day, dark transparent + light text by night), title less 3D premium blue"
+  "sha256": "0484cda97b71c1b92b5754f902cd388f130855f1062e0bfdb204903264c06cd1",
+  "notes": "v8.0: নামের লেখা সাদা; অ্যাপ বন্ধ থাকলেও নামাজের সময় নিজে নিজে সাইলেন্ট হবে ও সময় শেষে শব্দ ফিরবে"
 }
